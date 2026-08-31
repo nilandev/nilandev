@@ -12,6 +12,7 @@ My name is Nilanchala. I am a Software Architect from India🇮🇳, and current
 ### My recent posts on stacktips.com
 
 <!-- BLOG-POST-LIST:START -->
+- [Building Your First REST API with Spring Boot](https://stacktips.com/articles/building-your-first-rest-api-with-spring-boot)
 - [Setting Up Your First Spring Boot Project](https://stacktips.com/articles/setting-up-your-first-spring-boot-project)
 - [Configuration Management in Spring Boot](https://stacktips.com/articles/configuration-management-in-spring-boot)
 - [Prerequisites for Spring Boot Development](https://stacktips.com/articles/prerequisites-for-spring-boot-development)
@@ -31,5 +32,4 @@ My name is Nilanchala. I am a Software Architect from India🇮🇳, and current
 - [TreeSet in Java](https://stacktips.com/articles/treeset-in-java)
 - [LinkedHashSet in Java](https://stacktips.com/articles/linkedhashset-in-java)
 - [HashSet in Java](https://stacktips.com/articles/hashset-in-java)
-- [Stack in Java](https://stacktips.com/articles/stack-in-java)
 <!-- BLOG-POST-LIST:END -->
