@@ -19,7 +19,7 @@ My name is Nilanchala. I am a Software Architect from India🇮🇳, and current
 - [Java 17 Interview Questions and Answers](https://stacktips.com/articles/java-17-interview-questions-and-answers)
 - [Spring, Spring Boot Interview Question Answers](https://stacktips.com/articles/spring-boot-interview-questions-and-answers)
 - [Most Popular Java Interview Questions and Answers](https://stacktips.com/articles/most-popular-java-interview-questions-and-answers)
-- [Essential MongoDB Optimization Tips for Spring Boot Application](https://stacktips.com/articles/essential-mongodb-optimization-tips-for-spring-boot)
+- [Essential MongoDB Optimization Tips for Spring Boot Applications](https://stacktips.com/articles/essential-mongodb-optimization-tips-for-spring-boot)
 - [Introduction to Java Collections](https://stacktips.com/articles/introduction-to-java-collections)
 - [Hashtable in Java](https://stacktips.com/articles/hashtable-in-java)
 - [TreeMap in Java](https://stacktips.com/articles/treemap-in-java)
